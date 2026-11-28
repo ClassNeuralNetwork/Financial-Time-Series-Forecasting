@@ -1,0 +1,4 @@
+Modelo,Val R²w,Teste R²w,RMSE Val,RMSE Teste,MAE Val,MAE Teste,Parâmetros,Tempo (min),ΔR² Val vs LSTM (%),ΔR² Teste vs LSTM (%)
+core_lstm (Baseline),0.015193,0.002602,0.70711,0.73355,0.46267,0.48372,31105,13.26,0.0,0.0
+core_cnn_lstm,0.015846,0.002594,0.70687,0.73355,0.46202,0.48337,44993,15.86,4.3,-0.31
+core_lstm_attention,0.016013,0.004074,0.70681,0.73301,0.46209,0.48316,47873,16.67,5.4,56.57

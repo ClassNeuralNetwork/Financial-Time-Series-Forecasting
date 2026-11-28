@@ -70,7 +70,6 @@ Unidade3/
 ├── 03_core_cnn_lstm.ipynb            # Arquitetura CNN–LSTM
 ├── 03_core_gru.ipynb                 # Arquitetura GRU
 ├── 03_core_lstm_attention.ipynb      # Arquitetura LSTM + Self-Attention
-├── Apresentacao.pptx                 # Slides da apresentação
 ├── README.md                         # Documentação técnica do projeto
 └── LICENSE                           # Licença MIT
 ```

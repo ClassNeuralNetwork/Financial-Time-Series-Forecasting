@@ -1,0 +1,15 @@
+# Dados pesados: baixados pelo 00_loader.ipynb e gerados pelo 02_preparacao_core.ipynb
+*.parquet
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Backups e arquivos compactados
+*.zip
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
